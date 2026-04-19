@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(mkdir -p _intake)",
+      "Bash(cp \"/c/Users/quint/Downloads/Entrenemos_Documento_Producto.docx\" ./producto.docx)",
+      "Bash(cp \"/c/Users/quint/Downloads/Entrenemos_Dossier_Proyecto.docx\" ./dossier.docx)",
+      "Bash(cp \"/c/Users/quint/Downloads/design-system-ahead-app.skill\" ./ahead.skill.zip)",
+      "Bash(unzip -o producto.docx -d producto_ext)",
+      "Bash(python -c ' *)",
+      "Bash(node -e ' *)",
+      "Bash(cp \"/c/Users/quint/Downloads/Entrenemos_Design_System.pdf\" ds.pdf)",
+      "Bash(node parse.js)",
+      "WebFetch(domain:www.ahead-app.com)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"home:%{http_code}\\\\n\" http://localhost:3000/)",
+      "Bash(curl -s -o /dev/null -w \"ds:%{http_code}\\\\n\" http://localhost:3000/design-system)",
+      "mcp__Claude_Preview__preview_start",
+      "WebFetch(domain:support.claude.com)",
+      "Bash(winget install *)",
+      "Bash(where py *)",
+      "Read(//c/Users/quint/AppData/Local/Programs/Python/**)",
+      "Bash(\"C:/Users/quint/AppData/Local/Programs/Python/Python312/python.exe\" C:/Users/quint/Desktop/entrenemos-landing/.claude/skills/ui-ux-pro-max/scripts/search.py \"fitness wellness identity service editorial adult\" --design-system -p \"Entrenemos Experimento v2\" -f markdown)",
+      "Bash(\"C:/Users/quint/AppData/Local/Programs/Python/Python312/python.exe\" C:/Users/quint/Desktop/entrenemos-landing/.claude/skills/ui-ux-pro-max/scripts/search.py \"editorial serif warm adult determined\" --domain typography -n 5)",
+      "Bash(\"C:/Users/quint/AppData/Local/Programs/Python/Python312/python.exe\" C:/Users/quint/Desktop/entrenemos-landing/.claude/skills/ui-ux-pro-max/scripts/search.py \"micro-interaction personalization quiz progressive-disclosure\" --domain ux -n 6)"
+    ]
+  }
+}
